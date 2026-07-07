@@ -76,16 +76,7 @@ echo "6
 
 El análisis detallado se encuentra en el informe adjunto (`informe_complejidad_computacional.docx`).
 
-## Estructura del repositorio
+## Autores
 
-```
-.
-├── README.md
-├── preOrder.py
-├── postOrder.py
-└── informe_complejidad_computacional.docx
-```
-
-## Autor
-
-_(Agrega aquí tu nombre y curso)_
+Miguel Descance
+Erick Obando
